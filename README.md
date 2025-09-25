@@ -10,7 +10,7 @@ Hi — I'm Ian. I'm 16, from Littleton, Colorado, and I'm passionate about compu
 - 🎂 Age: 16
 - 🎾 Outside activity: Tennis (main hobby)
 - 🖥️ Interests: Computer Science & Cyber Security
-- 🟨 Primary language: JavaScript (learning more Python too)
+- 🟨 Primary language: Python(used to be java script)
 
 ## About me
 
